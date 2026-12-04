@@ -92,7 +92,7 @@
 - **Anti-IDOR Security:** Implemented resource ownership checks for private financial records and tokenized public invoice links.
 - **Webhook Integrity:** Implemented dynamic UPI QR payloads and HMAC-SHA256 signature verification for payment callbacks.
 - **Daemon Services:** Built background notifications through the Expo Push API and transactional email with NodeMailer.
-- [🔗 Website](https://follope.com) • [💻 Source Code](https://github.com/Follope/follope-app)
+- [🔗 Website](https://follope.com) 
 
 ---
 
@@ -101,7 +101,7 @@
 - Built and shipped the complete website for Robo Goal India, including competition information, event pages, galleries, and institutional collaboration enquiries.
 - Implemented a Django publishing backend for events, fixtures, photographs, and blog content, with a Next.js frontend.
 - Added enquiry administration, deployment documentation, and automated test suites.
-- [🔗 Live Website](https://robogoalindia.com) • [💻 Source Code](https://github.com/Kshitij-Raj-01/Robo-Goal-India)
+- [🔗 Live Website](https://robogoalindia.com) 
 
 ---
 
@@ -110,7 +110,7 @@
 - Built and shipped a client-owned platform with role-based access for distributors, shopkeepers, and customers, supporting B2B and B2C ordering.
 - Implemented medicine batch, expiry, and stock validation across the frontend, backend APIs, and database.
 - Integrated Razorpay payment verification and refund handling, and taught the client development concepts alongside implementation.
-- [🔗 Live Website](https://om-sanjeevani.com/) • [💻 Client-Owned Source Code](https://github.com/tripathianoop1892-lgtm/ShopIndia)
+- [🔗 Live Website](https://om-sanjeevani.com/)
 
 ---
 
